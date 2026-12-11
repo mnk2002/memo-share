@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>画像の受け渡し</title>
+<title>資料の受け渡し</title>
 <style>
   body{font-family:"Noto Sans JP","Yu Gothic UI",sans-serif;margin:0;background:#f2f3f7;color:#1d2433}
   main{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
@@ -16,12 +16,23 @@
   .card img{width:100%;display:block;border:1px solid #e6e9f0;border-radius:4px}
   .row{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:14px}
   .row a{background:#c4603e;color:#fff;text-decoration:none;padding:7px 14px;border-radius:6px;font-weight:700}
+  section{margin-top:34px}
+  h2{font-size:19px;margin:0 0 6px;padding-top:22px;border-top:1px solid #dfe3ec}
+  .how{font-size:14px;line-height:1.75;background:#fff;border:1px solid #dfe3ec;border-radius:10px;padding:12px 16px;margin:0 0 16px}
+  .how b{color:#14285a}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+  .btns a{display:inline-block;color:#fff;text-decoration:none;padding:11px 18px;border-radius:8px;font-weight:700}
+  .btns .p{background:#14285a}.btns .s{background:#c4603e}.btns .o{background:#fff;color:#14285a;border:1px solid #14285a}
+  .wide{background:#fff;border:1px solid #dfe3ec;border-radius:10px;padding:12px;max-width:720px}
+  .wide img{width:100%;display:block;border:1px solid #e6e9f0;border-radius:4px}
 </style>
 </head>
 <body>
 <main>
-  <h1>画像の受け渡し（4枚・1920×1080）</h1>
+  <h1>資料の受け渡し</h1>
   <p class="note">期間限定のページです。ダウンロードが済んだら削除します。</p>
+  <section style="margin-top:18px">
+  <h2>生成AIラボの画像（4枚・1920×1080）</h2>
   <a class="all" href="copilot_iroha_portal.zip" download>4枚まとめてダウンロード（zip）</a>
   <a class="all" href="speaker_notes.md" download="口頭補足用メモ.md" style="background:#c4603e;margin-left:10px">口頭補足用メモ（.md）</a>
   <div class="grid">
@@ -30,6 +41,33 @@
     <div class="card"><img src="portal_3.png" alt="3枚目"><div class="row"><span>3 / 4</span><a href="portal_3.png" download>ダウンロード</a></div></div>
     <div class="card"><img src="portal_4.png" alt="4枚目"><div class="row"><span>4 / 4</span><a href="portal_4.png" download>ダウンロード</a></div></div>
   </div>
+  </section>
+
+  <section>
+  <h2>共有会スライド（HTML・20枚）</h2>
+  <div class="btns">
+    <a class="p" href="copilot_iroha_slides.html" download>スライドをダウンロード（.html）</a>
+    <a class="s" href="copilot_iroha_slides.zip" download>zip でダウンロード</a>
+    <a class="o" href="copilot_iroha_slides.html" target="_blank" rel="noopener">ブラウザで開いて見る</a>
+  </div>
+  <div class="how">
+    ダウンロードしたファイルを、Edge か Chrome で開きます（ネットにつながっていなくても動きます）。<br>
+    <b>→ ／ ←</b> でページ送り（画面のクリックでも送れます）。<b>N</b> で画面の下に話すことのメモ、<b>P</b> で別の窓にメモ（矢印キーで一緒に進みます）。<br>
+    ファイル名のあとに <b>#名前</b> をつけて開くと、スライドの「担当者」がその名前になります（例: <code>copilot_iroha_slides.html#山田</code>）。<br>
+    .html のファイルがメールなどで止められるときは zip のほうを使ってください。
+  </div>
+  </section>
+
+  <section>
+  <h2>Reina のマルチエージェント環境マップ（画像・2920×3312 ／ HTML）</h2>
+  <div class="btns">
+    <a class="p" href="reina_agent_map/map.png" download="reina_agent_map.png">画像をダウンロード（.png）</a>
+    <a class="s" href="reina_agent_map.zip" download>HTML 版を zip でダウンロード</a>
+    <a class="o" href="reina_agent_map/index.html" target="_blank" rel="noopener">HTML 版をブラウザで開いて見る</a>
+  </div>
+  <div class="how">HTML 版は顔の画像を別のファイルで読みこむので、zip を展開して、中の <b>index.html</b> を開いてください。</div>
+  <div class="wide"><img src="reina_agent_map/map.png" alt="Reina のマルチエージェント環境マップ"></div>
+  </section>
 </main>
 </body>
 </html>
