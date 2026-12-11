@@ -108,7 +108,7 @@
     border: 5px solid #fff; box-shadow: 0 0 0 3px var(--accent-2);
     background: #e8e2dc;
   }
-  .portrait img { position: absolute; width: 301px; left: -48px; top: -5px; }
+  .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .name { margin-top: 14px; font-family: var(--round); font-size: 40px; color: var(--navy); line-height: 1; }
   .name small { font-family: var(--body); font-size: 15px; color: var(--ink-2); margin-left: 6px; vertical-align: 8px; }
   .core { margin-top: 10px; font-size: 14px; color: var(--ink-2); line-height: 1.65; }
@@ -195,7 +195,7 @@
     </section>
 
     <div class="reina" id="b-reina">
-      <div class="portrait"><img src="img/reina_standing_proud.png" alt="Reina"></div>
+      <div class="portrait"><img src="img/reina_portrait.png" alt="Reina"></div>
       <div class="name">Reina<small>レイナ</small></div>
       <p class="core">芯は <b>Claude Code</b><br>体は <b>MCP サーバー</b>たち</p>
       <div class="bubble-gap"></div>
